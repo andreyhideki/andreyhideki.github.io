@@ -1,5 +1,83 @@
-<html>
-    Fotos
-    <iframe src="https://drive.google.com/embeddedfolderview?id=1LG_MgIWGOHHflszDdqJgZ8h1q_nkcLMc#grid" style="width:100%; height:600px; border:0;"></iframe>
-</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Andrey Hideki</title>
+  <meta name="description" content="Página pessoal de Andrey Hideki.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --fundo: #f7f8f7;
+      --texto: #1d2522;
+      --suave: #56625d;
+      --linha: #d5dcd8;
+      --destaque: #17684f;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --fundo: #141917;
+        --texto: #e8edea;
+        --suave: #a0ada7;
+        --linha: #303a35;
+        --destaque: #74cdae;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--fundo);
+      color: var(--texto);
+      font: 1.0625rem/1.65 system-ui, sans-serif;
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: clamp(3rem, 12vh, 7rem) 1.5rem 3rem;
+    }
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(2.25rem, 8vw, 3.5rem);
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+    .intro { margin: 0; font-size: 1.25rem; color: var(--suave); }
+    section {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--linha);
+    }
+    h2 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+    p { margin: 0 0 1rem; }
+    a { color: var(--destaque); text-underline-offset: 0.2em; }
+    a:focus-visible { outline: 2px solid var(--destaque); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Andrey Hideki</h1>
+      <!-- Troque por uma frase sobre o que você faz -->
+      <p class="intro">Olá! Boas-vindas à minha página pessoal.</p>
+    </header>
 
+    <section>
+      <h2>Sobre mim</h2>
+      <!-- Conte aqui sua área, experiência e interesses -->
+      <p>Este é o meu espaço na web para me apresentar e compartilhar o que ando fazendo.</p>
+    </section>
+
+    <section>
+      <h2>Projetos</h2>
+      <!-- Depois, destaque aqui de 3 a 5 projetos -->
+      <p>Meus projetos públicos estão no <a href="https://github.com/andreyhideki?tab=repositories">GitHub</a>.</p>
+    </section>
+
+    <section>
+      <h2>Contato</h2>
+      <!-- Adicione aqui LinkedIn ou outros links -->
+      <p>Você me encontra no GitHub: <a href="https://github.com/andreyhideki">@andreyhideki</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
