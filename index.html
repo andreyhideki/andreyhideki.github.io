@@ -5,82 +5,84 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Andrey Hideki Nakano</title>
   <meta name="description" content="Página pessoal de Andrey Hideki Nakano.">
-  <style>
-    :root {
-      color-scheme: light dark;
-      --fundo: #f7f8f7;
-      --texto: #1d2522;
-      --suave: #56625d;
-      --linha: #d5dcd8;
-      --destaque: #17684f;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --fundo: #141917;
-        --texto: #e8edea;
-        --suave: #a0ada7;
-        --linha: #303a35;
-        --destaque: #74cdae;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--fundo);
-      color: var(--texto);
-      font: 1.0625rem/1.65 system-ui, sans-serif;
-    }
-    main {
-      max-width: 42rem;
-      margin: 0 auto;
-      padding: clamp(3rem, 12vh, 7rem) 1.5rem 3rem;
-    }
-    h1 {
-      margin: 0 0 1rem;
-      font-size: clamp(2.25rem, 8vw, 3.5rem);
-      line-height: 1.1;
-      letter-spacing: -0.02em;
-    }
-    .intro { margin: 0; font-size: 1.25rem; color: var(--suave); }
-    section {
-      margin-top: 3rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--linha);
-    }
-    h2 { margin: 0 0 0.5rem; font-size: 1.25rem; }
-    p { margin: 0 0 1rem; }
-    a { color: var(--destaque); text-underline-offset: 0.2em; }
-    a:focus-visible { outline: 2px solid var(--destaque); outline-offset: 3px; }
-  </style>
+  <link rel="icon" href="data:,">
+  <script>
+    // Aplica o tema escolhido antes de desenhar a página. O padrão é o claro.
+    try { document.documentElement.dataset.tema = localStorage.getItem('tema') === 'escuro' ? 'escuro' : 'claro' } catch { document.documentElement.dataset.tema = 'claro' }
+  </script>
+  <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-  <main>
-    <header>
+  <header class="capa">
+    <div class="etiqueta">
+      <small>Nome</small>
       <h1>Andrey Hideki Nakano</h1>
-      <p class="intro">Olá! Boas-vindas à minha página pessoal.</p>
-    </header>
+      <p><small>Matéria</small> Desenvolvimento de software</p>
+      <p><small>Desde</small> 2012</p>
+    </div>
+    <nav aria-label="Seções">
+      <a href="#nakano-studio">Nakano Studio</a>
+      <a href="#sobre">Sobre mim</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="redes">
+      <a href="https://github.com/andreyhideki">GitHub</a>
+      <a href="https://www.linkedin.com/in/andrey-nakano/">LinkedIn</a>
+    </div>
+  </header>
 
-    <section>
-      <h2>Sobre mim</h2>
-      <p>Sou desenvolvedor desde 2012. Comecei a carreira programando em Delphi e Oracle PL/SQL e, depois, migrei para C#, PHP, JavaScript e TypeScript.</p>
-    </section>
+  <main class="paginas">
+    <div class="conteudo">
+      <div class="topo"><button type="button" id="tema" hidden>Modo escuro</button></div>
 
-    <section id="nakano-studio">
-      <h2>Nakano Studio</h2>
-      <p>Nakano Studio é o nome que uso como desenvolvedor para publicar meus aplicativos.</p>
-      <p><a href="caderno-magico/">Caderno Mágico</a>: aplicativo Android de desenho para crianças. Feito com TypeScript, React e Capacitor. Leia a <a href="caderno-magico/politica-de-privacidade.html">política de privacidade</a>.</p>
-      <p>Suporte e dúvidas sobre os aplicativos: <a href="mailto:nakano.apps@gmail.com">nakano.apps@gmail.com</a>.</p>
-    </section>
+      <p class="intro">Olá! Sou desenvolvedor e criador do Nakano Studio.</p>
 
-    <section>
-      <h2>Outros projetos</h2>
-      <p>Meus outros projetos públicos estão no <a href="https://github.com/andreyhideki?tab=repositories">GitHub</a>.</p>
-    </section>
+      <section id="nakano-studio">
+        <h2>Nakano Studio</h2>
+        <p>Nakano Studio é o nome que uso como desenvolvedor para publicar meus aplicativos.</p>
+        <div class="app">
+          <img src="caderno-magico/icone.png" alt="" width="80" height="80">
+          <div>
+            <h3>Caderno Mágico</h3>
+            <p>Aplicativo Android de desenho para crianças. Feito com TypeScript, React e Capacitor.</p>
+            <div class="acoes">
+              <a href="caderno-magico/">Conhecer o app</a>
+              <a href="caderno-magico/politica-de-privacidade.html">Política de privacidade</a>
+            </div>
+          </div>
+        </div>
+        <p>Suporte e dúvidas sobre os aplicativos: <a href="mailto:nakano.apps@gmail.com">nakano.apps@gmail.com</a></p>
+      </section>
 
-    <section>
-      <h2>Contato</h2>
-      <p>Você me encontra no <a href="https://www.linkedin.com/in/andrey-nakano/">LinkedIn</a> e no <a href="https://github.com/andreyhideki">GitHub</a>.</p>
-    </section>
+      <section id="sobre">
+        <h2>Sobre mim</h2>
+        <p>Sou desenvolvedor desde 2012. Minha trajetória até aqui:</p>
+        <dl>
+          <dt>Início</dt>
+          <dd>Delphi e Oracle PL/SQL</dd>
+          <dt>Depois</dt>
+          <dd>C#, PHP, JavaScript e TypeScript</dd>
+        </dl>
+      </section>
+
+      <section id="contato">
+        <h2>Contato</h2>
+        <p>Fale comigo pelo <a href="https://www.linkedin.com/in/andrey-nakano/">LinkedIn</a>. Meus outros projetos públicos estão no <a href="https://github.com/andreyhideki?tab=repositories">GitHub</a>.</p>
+      </section>
+    </div>
   </main>
+
+  <script>
+    const raiz = document.documentElement
+    const botao = document.getElementById('tema')
+    const mostrar = () => { botao.textContent = raiz.dataset.tema === 'escuro' ? 'Modo claro' : 'Modo escuro' }
+    botao.addEventListener('click', () => {
+      raiz.dataset.tema = raiz.dataset.tema === 'escuro' ? 'claro' : 'escuro'
+      mostrar()
+      try { localStorage.setItem('tema', raiz.dataset.tema) } catch {}
+    })
+    mostrar()
+    botao.hidden = false
+  </script>
 </body>
 </html>
